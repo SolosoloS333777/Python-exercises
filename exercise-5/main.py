@@ -67,9 +67,11 @@ while cost>0:
             continue
         else:
             cost-=pay
-            change=-(cost)
+            
         if cost<0:
+            change=-(cost)
             cost=0
+            
         print(f"cost is {cost}")
 
 print(f"Your change is {change}")
