@@ -1,5 +1,9 @@
+#***************************************
+#First programme
+#***************************************
 num=int(input("Enter positive number: "))
 factorial=1
+
 for i in range(1,num+1):
     factorial*=i
 if num<0:
@@ -11,7 +15,7 @@ else:
 
 
 #**************************************
-#Same programe using while loop
+#Same programe using while loop - bit better modification
 #**************************************
 # while True:
 #     print("Enter -1 to stop the programme, otherwise,")
@@ -34,7 +38,7 @@ else:
   
 # print("End of the programme.")
 #***************************************
-#second programme
+#Second programme
 #***************************************
 print()
 for i in range(1,10):
@@ -43,7 +47,7 @@ for i in range(1,10):
     print()
 
 #***************************************
-#third programme
+#Third programme
 #***************************************
 
 cost=50
